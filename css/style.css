@@ -1,117 +1,117 @@
 * {
-    margin: 0;        /* Remove a margem padrão de todos os elementos */
-    border: 0;        /* Remove a borda padrão de todos os elementos */
-    padding: 0;       /* Remove o espaçamento interno padrão de todos os elementos */
+    margin: 0;
+    border: 0;
+    padding: 0;
 }
 
-main{
-    position: relative;    /* Define que o elemento terá posição relativa (base para elementos filhos absolutos) */
-    width:90%;             /* Largura do elemento será 90% da largura disponível */
-    height: 800px;         /* Altura fixa de 800px */
-    background-color: aqua;/* Define a cor de fundo azul claro (aqua) */
-    font-family: verdana;  /* Define a fonte do texto como Verdana */
-    color: #fff;           /* Define a cor do texto como branco */
-    text-align: center;    /* Alinha o texto centralizado horizontalmente */
-    margin: auto;          /* Centraliza o elemento horizontalmente na página */
-    font-size: 25px;       /* Define o tamanho da fonte como 25px */
+main {
+    position: relative;
+    width: 90%;
+    height: 800px;
+    background-color: aqua;
+    font-family: verdana;
+    color: #fff;
+    text-align: center;
+    margin: auto;
+    font-size: 25px;
 }
 
-#cabecalho_pagina{
-    position: relative;    /* Define posição relativa */
-    width:100%;            /* Ocupa 100% da largura da tela */
-    height: 120px;         /* Altura de 120px */
-    background-color: black;/* Cor de fundo preta */
-    display:flex;          /* Ativa o flexbox para alinhar os itens */
-    flex-direction: row;   /* Os elementos filhos ficam em linha (horizontal) */
-    align-items: center;   /* Alinha os itens verticalmente no centro */
-    justify-content: center;/* Alinha os itens horizontalmente no centro */
+#cabecalho_pagina {
+    position: relative;
+    width: 100%;
+    height: 120px;
+    background-color: black;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
 }
 
-#nav_superior{
-    position: relative;    /* Define posição relativa */
-    width:100%;            /* Ocupa 100% da largura */
-    height: 35px;          /* Altura de 35px */
-    background-color: blue;/* Cor de fundo azul */
-    text-align: left;      /* Texto alinhado à esquerda */
+#nav_superior {
+    position: relative;
+    width: 100%;
+    height: 35px;
+    background-color: blue;
+    text-align: left;
 }
 
-#nav_lateral{
-    position: relative;        /* Define posição relativa */
-    width:20%;                 /* Largura ocupa 20% da tela */
-    height: 600px;             /* Altura de 600px */
-    background-color: antiquewhite; /* Cor de fundo bege clara */
-    float:left;                /* Faz o elemento "flutuar" à esquerda */
+#nav_lateral {
+    position: relative;
+    width: 20%;
+    height: 600px;
+    background-color: antiquewhite;
+    float: left;
 }
 
-#meio{
-    position: relative;    /* Define posição relativa */
-    width:60%;             /* Ocupa 60% da largura */
-    height: 600px;         /* Altura de 600px */
-    background-color: pink;/* Fundo rosa */
-    float:left;            /* Flutua à esquerda (ao lado do nav_lateral) */
+#meio {
+    position: relative;
+    width: 60%;
+    height: 600px;
+    background-color: pink;
+    float: left;
 }
 
-aside{
-    position: relative;    /* Define posição relativa */
-    width:20%;             /* Ocupa 20% da largura */
-    height: 600px;         /* Altura de 600px */
-    background-color: hotpink;/* Fundo rosa forte */
-    float:left;            /* Flutua à esquerda (ao lado do meio) */
+aside {
+    position: relative;
+    width: 20%;
+    height: 600px;
+    background-color: hotpink;
+    float: left;
 }
 
-footer{
-    position: relative;    /* Define posição relativa */
-    width:100%;            /* Ocupa toda a largura */
-    height: 80px;          /* Altura de 80px */
-    background-color: black;/* Fundo preto */
-    clear:left;            /* "Limpa" os floats anteriores (nav, meio, aside) */
+footer {
+    position: relative;
+    width: 100%;
+    height: 80px;
+    background-color: black;
+    clear: left;
 }
 
-#cabecalho_meio{
-    position: relative;    /* Define posição relativa */
-    width:95%;             /* Ocupa 95% da largura do pai */
-    height: 35px;          /* Altura de 35px */
-    background-color: white;/* Fundo branco */
-    color: black;          /* Texto preto */
-    margin: auto;          /* Centraliza horizontalmente */
+#cabecalho_meio {
+    position: relative;
+    width: 95%;
+    height: 35px;
+    background-color: white;
+    color: black;
+    margin: auto;
 }
 
-#conteudo_meio{
-    position: relative;    /* Define posição relativa */
-    width:95%;             /* Largura de 95% do pai */
-    height: 200px;         /* Altura de 200px */
-    background-color: rgb(128, 56, 4);/* Fundo marrom */
-    margin: auto;          /* Centraliza horizontalmente */
-    margin-top: 10px;      /* Espaço de 10px acima */
+#conteudo_meio {
+    position: relative;
+    width: 95%;
+    height: 200px;
+    background-color: rgb(128, 56, 4);
+    margin: auto;
+    margin-top: 10px;
 }
 
-p{
-    position: relative;    /* Define posição relativa */
-    width:95%;             /* Ocupa 95% da largura do pai */
-    height: 150px;         /* Altura de 150px */
-    background-color: #9162b8;/* Fundo roxo claro */
-    margin: auto;          /* Centraliza horizontalmente */
-    margin-top: 10px;      /* Espaço de 10px acima */
-    text-align: left;      /* Texto alinhado à esquerda */
-    color: black;          /* Texto preto */
-    font-size:10px;        /* Fonte pequena (10px) */
+p {
+    position: relative;
+    width: 95%;
+    height: 150px;
+    background-color: #9162b8;
+    margin: auto;
+    margin-top: 10px;
+    text-align: left;
+    color: black;
+    font-size: 10px;
 }
 
-#alinha{
-    position: relative;    /* Define posição relativa */
-    width:95%;             /* Ocupa 95% da largura */
-    height: 130px;         /* Altura de 130px */
-    margin: auto;          /* Centraliza horizontalmente */
-    margin-top: 10px;      /* Espaço de 10px acima */
-    display:flex;          /* Usa flexbox */
-    flex-direction: row;   /* Os itens filhos ficam em linha */
-    align-items: center;   /* Alinha os itens no centro vertical */
-    justify-content: space-between;/* Distribui os itens deixando espaço entre eles */
+#alinha {
+    position: relative;
+    width: 95%;
+    height: 130px;
+    margin: auto;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
 }
 
-.caixa{
-    position: relative;    /* Define posição relativa */
-    width:32%;             /* Cada caixa ocupa 32% da largura */
-    height: 120px;         /* Altura de 120px */
-    background-color: #999;/* Cor de fundo cinza */
+.caixa {
+    position: relative;
+    width: 32%;
+    height: 120px;
+    background-color: #999;
 }
